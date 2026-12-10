@@ -61,5 +61,26 @@
     "customTitle": "La Jota Noticiero Matinal",
     "bitrate": "96k",
     "createdAt": "2026-10-07T13:05:10.692Z"
+  },
+  {
+    "id": "sched_1796865344418",
+    "stationId": "rdo_rtarma",
+    "stationName": "Radio Tarma",
+    "frequency": "99.3 FM",
+    "province": "Tarma",
+    "streamUrl": "https://cloud9.ldwebstudios.net:7003/;",
+    "enabled": true,
+    "timePeru": "07:30",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 5400,
+    "customTitle": "Radio Noticias",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T01:15:44.418Z"
   }
 ]
