@@ -82,5 +82,25 @@
     "customTitle": "Radio Noticias",
     "bitrate": "96k",
     "createdAt": "2026-12-10T01:15:44.418Z"
+  },
+  {
+    "id": "sched_1796865769025",
+    "stationId": "rad-570693",
+    "stationName": "Radio 15-50",
+    "frequency": "100.0 FM",
+    "province": "Huancayo",
+    "streamUrl": "https://streaming.virtugo.digital:8002/stream",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 7200,
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T01:22:49.025Z"
   }
 ]
