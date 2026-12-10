@@ -8,6 +8,8 @@ on:
     - cron: '0 18 * * 1,2,3,4,5'
     # La Jota (105.7 FM) a las 7:20 AM PET (12:20 UTC)
     - cron: '20 12 * * 1,2,3,4,5'
+    # Radio Tarma (99.3 FM) a las 7:30 AM PET (12:30 UTC)
+    - cron: '30 12 * * 1,2,3,4,5'
     
   # Permite ejecutarlo manualmente cuando quieras desde GitHub o Panel Admin
   workflow_dispatch:
