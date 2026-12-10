@@ -102,5 +102,215 @@
     "durationSecs": 7200,
     "bitrate": "96k",
     "createdAt": "2026-12-10T01:22:49.025Z"
+  },
+  {
+    "id": "sched_db_rdo_Huancayo",
+    "stationId": "rdo_Huancayo",
+    "stationName": "Radio Huancayo",
+    "frequency": "98.1 FM",
+    "province": "Huancayo",
+    "streamUrl": "https://cloud9.ldwebstudios.net:7000/stream?type=http&nocache=5",
+    "enabled": true,
+    "timePeru": "13:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Radio Huancayo",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:03.812Z"
+  },
+  {
+    "id": "sched_db_rdo_sjuvenil",
+    "stationId": "rdo_sjuvenil",
+    "stationName": "Stacion Juvenil",
+    "frequency": "Online",
+    "province": "Huancayo",
+    "streamUrl": "https://stream.zeno.fm/cnwgpwq3mijuv",
+    "enabled": true,
+    "timePeru": "18:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Stacion Juvenil",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:03.812Z"
+  },
+  {
+    "id": "sched_db_rdo_contital",
+    "stationId": "rdo_contital",
+    "stationName": "Continental",
+    "frequency": "100.0 FM",
+    "province": "Tarma",
+    "streamUrl": "https://stream.zenolive.com/0e97990k0xquv",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Continental",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:03.812Z"
+  },
+  {
+    "id": "sched_db_rdo_s99",
+    "stationId": "rdo_s99",
+    "stationName": "Estudio 99",
+    "frequency": "100.0 FM",
+    "province": "Tarma",
+    "streamUrl": "https://sonic.dattassd.com:8250/1",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Estudio 99",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:03.812Z"
+  },
+  {
+    "id": "sched_db_rdo_zlradio",
+    "stationId": "rdo_zlradio",
+    "stationName": "ZL Radio",
+    "frequency": "100.0 FM",
+    "province": "Tarma",
+    "streamUrl": "https://audio1stream.com/8122/stream",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central ZL Radio",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:03.812Z"
+  },
+  {
+    "id": "sched_db_f5db91d0-d076-41c2-bd63-877787532043",
+    "stationId": "f5db91d0-d076-41c2-bd63-877787532043",
+    "stationName": "Radio Alegría Tarma",
+    "frequency": "100.0 FM",
+    "province": "Tarma",
+    "streamUrl": "https://sonic.dattassd.com:8202/stream",
+    "enabled": true,
+    "timePeru": "13:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Radio Alegría Tarma",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:09.356Z"
+  },
+  {
+    "id": "sched_db_94c0a8b5-d5bc-4634-8899-a1830e8ccba6",
+    "stationId": "94c0a8b5-d5bc-4634-8899-a1830e8ccba6",
+    "stationName": "Estación Satélite",
+    "frequency": "101.3 FM",
+    "province": "Tarma",
+    "streamUrl": "https://radio.publikarte.com.pe/listen/satelite/stream",
+    "enabled": true,
+    "timePeru": "18:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Estación Satélite",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:09.356Z"
+  },
+  {
+    "id": "sched_db_rad-294083",
+    "stationId": "rad-294083",
+    "stationName": "Stacion Rock",
+    "frequency": "Online",
+    "province": "Huancayo",
+    "streamUrl": "https://stream-179.surfernetwork.com/hyy27v4xm18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoeXkyN3Y0eG0xOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJxcDRaZGFvb1FtZUlMZDVBSGMydEJ3IiwiaWF0IjoxNzgzOTA2MzU5LCJleHAiOjE3ODM5MDY0MTl9.RyZCbCApg8ReF-S7HUP9Tb0KsnyUHr5TXJjcH4FmCL4",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Stacion Rock",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:09.356Z"
+  },
+  {
+    "id": "sched_db_rad-339510",
+    "stationId": "rad-339510",
+    "stationName": "RPP Huancayo",
+    "frequency": "100.0 FM",
+    "province": "Huancayo",
+    "streamUrl": "https://mdstrm.com/audio/5faee302f4a091201c9ccaa0/live.m3u8",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central RPP Huancayo",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:09.356Z"
+  },
+  {
+    "id": "sched_db_rad-008771",
+    "stationId": "rad-008771",
+    "stationName": "Radio Tropicana",
+    "frequency": "101.7 FM",
+    "province": "Chanchamayo",
+    "streamUrl": "https://cloud9.ldwebstudios.net:7004/;",
+    "enabled": true,
+    "timePeru": "07:00",
+    "daysOfWeek": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durationSecs": 3600,
+    "customTitle": "Noticiero Central Radio Tropicana",
+    "bitrate": "96k",
+    "createdAt": "2026-12-10T21:48:09.356Z"
   }
 ]
