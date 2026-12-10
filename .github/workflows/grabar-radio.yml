@@ -12,6 +12,8 @@ on:
     - cron: '30 12 * * 1,2,3,4,5'
     # Radio 15-50 (100.0 FM) a las 7:00 AM PET (12:00 UTC)
     - cron: '0 12 * * 1,2,3,4,5'
+    # Stacion Juvenil (Online) a las 6:00 PM PET (23:00 UTC)
+    - cron: '0 23 * * 1,2,3,4,5'
     
   # Permite ejecutarlo manualmente cuando quieras desde GitHub o Panel Admin
   workflow_dispatch:
@@ -80,7 +82,7 @@ jobs:
           CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME || 'bk9klm2l' }}
           CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
-          CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET || 'canal_digital_audio' }}
+          CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET || 'RADIO LA J 07/10' }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY || secrets.VITE_SUPABASE_ANON_KEY }}
           STATION_ID: ${{ inputs.station || 'auto' }}
