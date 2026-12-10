@@ -10,6 +10,8 @@ on:
     - cron: '20 12 * * 1,2,3,4,5'
     # Radio Tarma (99.3 FM) a las 7:30 AM PET (12:30 UTC)
     - cron: '30 12 * * 1,2,3,4,5'
+    # Radio 15-50 (100.0 FM) a las 7:00 AM PET (12:00 UTC)
+    - cron: '0 12 * * 1,2,3,4,5'
     
   # Permite ejecutarlo manualmente cuando quieras desde GitHub o Panel Admin
   workflow_dispatch:
